@@ -1,0 +1,20 @@
+[
+  {
+    "id": "demo-escritorio",
+    "place": "Escritorio de demostración",
+    "source": "traffic",
+    "context": "focus",
+    "perceivedIntensity": 4,
+    "observedAt": "2026-12-02T15:00:00.000Z",
+    "note": "Registro sintético: ventana abierta durante una tarea de lectura.",
+    "experiments": [
+      {
+        "id": "demo-exp-1",
+        "action": "Mover la lectura a otra habitación por 30 minutos",
+        "plannedFor": "2026-12-03T15:00:00.000Z",
+        "outcome": "better",
+        "note": "Dato sintético: se percibió más cómodo para concentrarse."
+      }
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+schema_version: 1
+resources:
+  sound_observations:
+    path: /api/sound-observations
+    id: id
+    seed: seeds/sound_observations.json

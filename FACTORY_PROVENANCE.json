@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "owner": "GianSandoval5",
+  "request": {
+    "framework": "react-native",
+    "repo_name": "react-native-pausa-sonora",
+    "app_name": "pausa_sonora",
+    "project_dir": "projects/pausa-sonora",
+    "description": "Bit\u00e1cora privada de percepci\u00f3n sonora y experimentos contextuales con Expo y MobileLab SQLite."
+  },
+  "source_sha": "400c70deace75e199ffd06d25e2ca10d23fe59b4",
+  "run_url": "https://github.com/GianSandoval5/mobile-ai-factory/actions/runs/46890444444",
+  "sdk": {
+    "node": "v22.23.5",
+    "packages": {
+      "expo": "~57.0.33",
+      "expo-build-properties": "~57.0.23",
+      "expo-status-bar": "~57.0.1",
+      "react": "19.2.3",
+      "react-native": "0.86.3",
+      "react-native-safe-area-context": "~5.7.0"
+    }
+  },
+  "tests_passed": 14,
+  "coverage_lines": {
+    "hit": 133,
+    "found": 191
+  },
+  "analysis": "passed",
+  "build": {
+    "kind": "expo-android-bundle",
+    "status": "passed"
+  },
+  "dependency_audit": {
+    "provider": "npm audit",
+    "scope": "production",
+    "vulnerabilities": {
+      "info": 0,
+      "low": 0,
+      "moderate": 3,
+      "high": 0,
+      "critical": 0,
+      "total": 3
+    }
+  },
+  "source_digest": "4fafd5769fdcf9ef3270429f34b171de9cc9a6776cf2296710f9182e81327f6a"
+}
